@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Packaging
+*.egg-info/
+dist/
+build/
+
+# OS / Editor
+.DS_Store
+.vscode/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Generated artifacts
+outputs/**/*.csv
+outputs/**/*.png
+outputs/**/*.pdf
+# Keep the final markdown report(s) if you want them visible on GitHub
+!outputs/**/*.md
